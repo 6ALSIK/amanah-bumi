@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amanah Bumi: Karhutla dan Tanggung Jawab Khalifah</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,700&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#e8ece9;--sf:#f6f8f6;--ink:#17211c;--mute:#52605a;--moss:#2c6a49;--on:#fff;--ember:#b8440f;--line:#c3ccc6;--smoke:#d3dad5;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111714;--sf:#1a231f;--ink:#e6ece8;--mute:#9fb0a7;--moss:#6fc597;--on:#0f1713;--ember:#f08a55;--line:#32413a;--smoke:#2a3631;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111714;--sf:#1a231f;--ink:#e6ece8;--mute:#9fb0a7;--moss:#6fc597;--on:#0f1713;--ember:#f08a55;--line:#32413a;--smoke:#2a3631;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Public Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,6vw,3.7rem)}h2{font-size:clamp(1.5rem,3.5vw,2.2rem)}h3{font-size:1.15rem}
+p{margin:0 0 1em;max-width:68ch}a{color:var(--moss)}
+button{font:inherit;cursor:pointer;color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ember);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+#rp{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--ember)}
+.bar{max-width:1100px;margin:auto;display:flex;align-items:center;gap:6px;padding:8px 16px}
+.brand{font:700 1.1rem Literata,Georgia,serif;text-decoration:none;color:var(--ink);margin-right:auto}
+.menu{display:flex;gap:2px;align-items:center}
+.menu>a,.dd>button{background:none;border:0;padding:8px 12px;border-radius:6px;text-decoration:none;color:var(--ink);font-size:.93rem}
+.menu>a:hover,.dd>button:hover,.menu a.on{background:var(--smoke)}
+.menu>a.book{background:var(--moss);color:var(--on);font-weight:600}
+.dd{position:relative}
+.dd ul{display:none;position:absolute;top:100%;left:0;min-width:220px;margin:4px 0 0;padding:6px;list-style:none;background:var(--sf);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px #0003}
+.dd.open ul{display:block}
+.dd li a{display:block;padding:8px 12px;border-radius:6px;text-decoration:none;color:var(--ink);font-size:.93rem}
+.dd li a:hover{background:var(--smoke)}
+.ic{background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+#burger{display:none}
+@media (max-width:860px){
+ #burger{display:block}
+ .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 14px;max-height:75vh;overflow:auto}
+ .menu.show{display:flex}
+ .dd ul{position:static;box-shadow:none;margin:0 0 4px 10px}
+ .dd>button{width:100%;text-align:left}
+}
+section{max-width:1100px;margin:auto;padding:68px 16px 20px}
+.kick{color:var(--ember);font-weight:600;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.hero{padding-top:56px}
+.lead{font-size:1.15rem;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600;border:1px solid var(--moss);color:var(--moss)}
+.btn.p{background:var(--moss);color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:18px 0}
+.box{background:var(--sf);border:1px solid var(--line);border-radius:10px;padding:18px}
+.box h3{color:var(--moss)}.box p{margin:0;font-size:.97rem}
+.stat{font:700 2.1rem Literata,Georgia,serif;color:var(--ember);display:block;line-height:1.1;margin-bottom:6px}
+.note{font-size:.86rem;color:var(--mute)}
+blockquote{margin:18px 0;padding:4px 0 4px 18px;border-left:4px solid var(--moss);font-family:Literata,Georgia,serif;max-width:64ch}
+blockquote cite{display:block;font:400 .85rem "Public Sans",sans-serif;color:var(--mute);margin-top:4px}
+details{background:var(--sf);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+summary{padding:14px 18px;cursor:pointer;font:700 1.05rem Literata,Georgia,serif}
+details>div{padding:0 18px 14px}details p{font-size:.97rem}
+.chart{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:20px}
+.cols{display:flex;align-items:flex-end;gap:8px;height:230px;border-bottom:2px solid var(--ink);margin-top:14px}
+.col{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;background:none;border:0;padding:0;min-width:0}
+.col i{display:block;width:100%;background:var(--smoke);border-radius:4px 4px 0 0}
+.col.big i{background:var(--ember)}.col[aria-pressed="true"] i{outline:3px solid var(--moss)}
+.yrs{display:flex;gap:8px;font-size:.8rem;color:var(--mute)}.yrs span{flex:1;text-align:center}
+.det{margin-top:14px;padding:12px 16px;background:var(--bg);border-radius:8px;border-left:4px solid var(--ember);font-size:.95rem}
+.tl{list-style:none;margin:20px 0;padding:0 0 0 22px;border-left:3px solid var(--line)}
+.tl li{position:relative;margin-bottom:18px}
+.tl li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--ember)}
+.tl b{font-family:Literata,Georgia,serif}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tab{background:var(--sf);border:1px solid var(--line);border-radius:999px;padding:6px 16px}
+.tab[aria-selected="true"]{background:var(--moss);color:var(--on);border-color:var(--moss)}
+.pn ul{margin:0;padding-left:1.2em}.pn li{margin-bottom:.45em}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;background:var(--sf)}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;font-size:.93rem;vertical-align:top}th{background:var(--smoke)}
+.q{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:22px;max-width:720px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 14px;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.opt.ok{border-color:var(--moss);background:color-mix(in srgb,var(--moss) 20%,var(--bg))}.opt.no{border-color:var(--ember)}
+#eb{max-width:none;background:var(--sf);border-block:1px solid var(--line);margin-top:56px;padding-bottom:56px}
+.ebw{max-width:1000px;margin:20px auto 0;display:grid;grid-template-columns:230px 1fr;gap:18px}
+@media (max-width:760px){.ebw{grid-template-columns:1fr}}
+.toc{display:flex;flex-direction:column;gap:4px;align-self:start}
+@media (max-width:760px){.toc{flex-direction:row;overflow-x:auto}}
+.toc button{background:none;border:0;text-align:left;padding:8px 12px;border-radius:6px;font-size:.9rem;white-space:nowrap}
+.toc button[aria-current="true"]{background:var(--moss);color:var(--on)}
+.rd{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pg{padding:30px clamp(18px,4vw,42px);min-height:360px}
+.ctl{display:flex;align-items:center;gap:12px;padding:12px 16px;border-top:1px solid var(--line);background:var(--sf)}
+.ctl button{background:var(--moss);color:var(--on);border:0;border-radius:8px;padding:8px 18px;font-weight:600}
+.ctl button:disabled{opacity:.35;cursor:default}
+.pr{flex:1;height:6px;background:var(--smoke);border-radius:3px}.pr div{height:100%;background:var(--ember);border-radius:3px}
+footer{max-width:1100px;margin:auto;padding:36px 16px 56px;color:var(--mute);font-size:.88rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.ctl,.toc{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar">
+<a class="brand" href="#beranda">🌱 Amanah Bumi</a>
+<nav class="menu" id="menu" aria-label="Menu utama">
+<a href="#beranda">Beranda</a>
+<div class="dd"><button aria-expanded="false" aria-haspopup="true">Kajian ▾</button><ul>
+<li><a href="#khalifah">Khalifah dan Amanah</a></li><li><a href="#fasad">Fasad dan Kaidah Fikih</a></li><li><a href="#fatwa">Fatwa MUI dan Hukum</a></li></ul></div>
+<div class="dd"><button aria-expanded="false" aria-haspopup="true">Data ▾</button><ul>
+<li><a href="#data">Grafik Luas Karhutla</a></li><li><a href="#linimasa">Linimasa</a></li><li><a href="#sebab">Penyebab dan Dampak</a></li><li><a href="#kasus">Studi Kasus</a></li></ul></div>
+<a href="#aksi">Aksi</a><a href="#kuis">Kuis</a><a class="book" href="#eb">E-Book Mini</a>
+</nav>
+<button class="ic" id="th" aria-label="Ganti tema terang atau gelap">◐</button>
+<button class="ic" id="burger" aria-label="Buka menu" aria-expanded="false">☰</button>
+</div>
+<div id="rp"></div>
+</header>
+
+<section id="beranda" class="hero">
+<div class="kick">Studi kasus · Teknik Industri Unand</div>
+<h1>Api yang membakar hutan juga membakar amanah</h1>
+<p class="lead">Pembakaran hutan dan lahan bukan hanya soal hukum dan ekonomi. Dalam Islam, manusia adalah khalifah di bumi: diberi kepercayaan untuk menjaga, bukan memiliki secara mutlak. Situs ini merangkum kajian proposal “Pembakaran Hutan dan Lahan sebagai Pelanggaran Amanah Manusia sebagai Khalifah di Bumi”.</p>
+<div class="cta"><a class="btn p" href="#eb">Baca E-Book Mini</a><a class="btn" href="#data">Lihat data</a><a class="btn" href="#kuis">Uji pemahaman</a></div>
+<div class="grid">
+<div class="box"><span class="stat">2,61 juta ha</span><p>Lahan terbakar pada 2015, tahun kebakaran terbesar dalam data proposal (SiPongi/KLHK).</p></div>
+<div class="box"><span class="stat">US$16,1 miliar</span><p>Perkiraan kerugian ekonomi 2015 menurut Bank Dunia, sekitar 1,9% PDB.</p></div>
+<div class="box"><span class="stat">±99%</span><p>Porsi karhutla yang menurut BNPB disebabkan ulah manusia. Ini pernyataan lembaga; tiap kasus tetap perlu pembuktian hukum.</p></div>
+<div class="box"><span class="stat">Haram</span><p>Hukum pembakaran hutan dan lahan yang merusak menurut Fatwa MUI No. 30 Tahun 2016.</p></div>
+</div>
+</section>
+
+<section id="khalifah">
+<div class="kick">Kajian 1</div><h2>Khalifah dan amanah</h2>
+<p>Khalifah berarti pihak yang diberi mandat mengelola bumi sesuai kehendak Allah Swt. Kedudukan ini adalah kepercayaan yang akan dimintai pertanggungjawaban.</p>
+<div class="grid">
+<div class="box"><h3>Memakmurkan bumi</h3><p>Manusia diciptakan dari bumi dan diminta memakmurkannya (QS. Hud [11]: 61).</p></div>
+<div class="box"><h3>Amanah yang berat</h3><p>Langit, bumi, dan gunung enggan memikulnya, lalu manusia yang memikul (QS. Al-Ahzab [33]: 72).</p></div>
+<div class="box"><h3>Pertanggungjawaban</h3><p>Setiap orang adalah pemimpin atas yang dipimpinnya (HR. Bukhari no. 893; Muslim no. 1829).</p></div>
+</div>
+<blockquote>“Sesungguhnya dunia itu manis dan hijau, dan Allah menjadikan kalian khalifah di dalamnya, lalu Dia melihat bagaimana kalian berbuat.”<cite>HR. Muslim no. 2742</cite></blockquote>
+</section>
+
+<section id="fasad">
+<div class="kick">Kajian 2</div><h2>Fasad dan kaidah fikih</h2>
+<p>Buka tiap panel untuk melihat dalil dan kaitannya dengan karhutla.</p>
+<details><summary>Larangan berbuat kerusakan (fasad)</summary><div><p>QS. Al-A’raf [7]: 56 melarang membuat kerusakan di bumi setelah diperbaiki. QS. Ar-Rum [30]: 41 menegaskan kerusakan di darat dan laut muncul akibat perbuatan manusia. QS. Al-Baqarah [2]: 205 mencela usaha merusak tanam-tanaman.</p><p>Pembakaran yang merusak hutan, mencemari udara, dan mematikan satwa dapat dianalisis sebagai fasad.</p></div></details>
+<details><summary>La dharar wa la dhirar</summary><div><p>“Tidak boleh membahayakan diri sendiri dan tidak boleh membahayakan orang lain” (HR. Ibnu Majah). Kabut asap menimpa orang yang tidak ikut membakar, sehingga bukan urusan privat pemilik lahan.</p></div></details>
+<details><summary>Mizan dan larangan israf</summary><div><p>Alam diciptakan seimbang dan manusia dilarang merusak keseimbangan itu (QS. Ar-Rahman [55]: 7–8). Sikap berlebihan dan serakah dilarang (QS. Al-A’raf [7]: 31).</p></div></details>
+<details><summary>Menolak kerusakan didahulukan daripada meraih manfaat</summary><div><p>Kaidah dar’ul mafasid muqaddamun ‘ala jalbil mashalih dan adh-dhararu yuzal menegaskan bahwa keuntungan ekonomi cepat dari membuka lahan tidak membenarkan kerusakan luas.</p></div></details>
+<details><summary>Kehati-hatian terhadap api</summary><div><p>Nabi saw. melarang membiarkan api menyala saat tidur (HR. Bukhari no. 6293; Muslim no. 2015). Prinsip kehati-hatian ini berlaku lebih besar pada pembukaan lahan yang risikonya meluas.</p></div></details>
+</section>
+
+<section id="fatwa">
+<div class="kick">Kajian 3</div><h2>Fatwa MUI dan hukum positif</h2>
+<p>Fatwa MUI No. 30 Tahun 2016 (ditetapkan 27 Juli 2016) menyatakan haram pembakaran hutan dan lahan yang menimbulkan kerusakan, pencemaran, kerugian, dan gangguan kesehatan; haram pula memfasilitasi, membiarkan, atau mengambil keuntungan dari pembakaran itu; serta mewajibkan pengendalian.</p>
+<div class="tw"><table><thead><tr><th>Peraturan</th><th>Ketentuan</th><th>Ancaman</th></tr></thead><tbody>
+<tr><td>UU 41/1999 Kehutanan (diubah UU 6/2023)</td><td>Melarang pembakaran hutan</td><td>Penjara maks. 15 tahun, denda maks. Rp7,5 miliar (pembakaran sengaja)</td></tr>
+<tr><td>UU 32/2009 Lingkungan Hidup, Pasal 69 ayat (1) huruf h</td><td>Melarang membuka lahan dengan membakar</td><td>Penjara 3–10 tahun, denda Rp3–10 miliar (Pasal 108)</td></tr>
+<tr><td>UU 39/2014 Perkebunan, Pasal 56</td><td>Melarang pelaku usaha membuka lahan dengan membakar</td><td>Penjara maks. 10 tahun, denda maks. Rp10 miliar (Pasal 108)</td></tr>
+<tr><td>UU 26/2014</td><td>Pengesahan Persetujuan ASEAN tentang Pencemaran Asap Lintas Batas</td><td>Kerja sama regional</td></tr></tbody></table></div>
+<p class="note" style="margin-top:10px">Penomoran pasal dapat berbeda antarsumber akibat perubahan oleh UU Cipta Kerja; rujuk teks resmi. UU 32/2009 Pasal 69 ayat (2) memberi pengecualian terbatas bagi kearifan lokal: maksimal 2 hektare per kepala keluarga untuk varietas lokal dengan sekat bakar.</p>
+</section>
+
+<section id="data">
+<div class="kick">Data 1</div><h2>Luas karhutla per tahun</h2>
+<p>Klik salah satu batang untuk melihat keterangannya.</p>
+<div class="chart"><h3 style="margin:0">Luas terbakar (ribu hektare)</h3>
+<div class="cols" id="cols" role="group" aria-label="Pilih tahun"></div><div class="yrs" id="yrs"></div>
+<div class="det" id="det" aria-live="polite"></div></div>
+<p class="note" style="margin-top:10px">Sumber: SiPongi/KLHK sebagaimana dikutip proposal. Angka antarsumber dapat berbeda karena metode dan waktu pengambilan data. Untuk 2026, data resmi SiPongi Januari–Juli mencatat 202.004,30 hektare (naik sekitar 69% dari periode sama 2025); perkiraan independen FireWatch Nusantara Atlas Januari–Oktober sekitar 2,88 juta hektare dan bukan data resmi.</p>
+</section>
+
+<section id="linimasa">
+<div class="kick">Data 2</div><h2>Linimasa</h2>
+<ol class="tl">
+<li><b>1997</b><br>Kebakaran hutan dan gambut melepaskan 0,81–2,57 gigaton karbon, setara 13–40% emisi bahan bakar fosil global tahun itu (Page dkk., 2002).</li>
+<li><b>2012</b><br>Pembakaran sekitar 1.000 hektare gambut Rawa Tripa, Aceh, yang kemudian berujung putusan terhadap PT Kallista Alam.</li>
+<li><b>2015</b><br>Sekitar 2,61 juta hektare terbakar; Koplitz dkk. memperkirakan sekitar 100.300 kematian dini akibat asap di tiga negara.</li>
+<li><b>2016</b><br>MUI menerbitkan Fatwa No. 30 Tahun 2016.</li>
+<li><b>2019</b><br>Sekitar 1,65 juta hektare terbakar.</li>
+<li><b>2023</b><br>Sekitar 1,16 juta hektare terbakar, tahun El Niño.</li>
+<li><b>2026</b><br>Karhutla kembali meluas. Kemenkes melaporkan 333.470 kasus ISPA pada 18 Agustus–21 Oktober 2026, 75.172 di antaranya balita. MUI menegaskan kembali fatwanya pada Oktober.</li>
+</ol>
+</section>
+
+<section id="sebab">
+<div class="kick">Data 3</div><h2>Penyebab dan dampak</h2>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="box pn" id="pn" role="tabpanel" aria-live="polite"></div>
+<p class="note" style="margin-top:10px">Tidak semua kebakaran dapat langsung dikategorikan sebagai pembakaran sengaja. Penentuan penyebab memerlukan bukti kasus dan proses yang berwenang.</p>
+</section>
+
+<section id="kasus">
+<div class="kick">Data 4</div><h2>Studi kasus: PT Kallista Alam</h2>
+<p>Perusahaan ini dinyatakan terbukti membakar sekitar 1.000 hektare gambut Rawa Tripa, Nagan Raya, Aceh, pada 2012. Berdasarkan putusan Mahkamah Agung No. 651 K/Pdt/2015, perusahaan wajib membayar ganti rugi materiil Rp114,3 miliar dan biaya pemulihan lingkungan Rp251,7 miliar, total sekitar Rp366 miliar.</p>
+<p>Perkara ini menunjukkan panjangnya proses: kasus bermula pada 2012, sedangkan pemberitaan 2023 masih melaporkan perusahaan mencicil ganti rugi. Contoh ini dipakai sebagai gambaran penegakan hukum, bukan untuk menuduh pihak lain tanpa bukti.</p>
+</section>
+
+<section id="aksi">
+<div class="kick">Aksi</div><h2>Yang bisa dilakukan tiap pihak</h2>
+<div class="tabs" id="ptabs"></div>
+<div class="box pn" id="pp" aria-live="polite"></div>
+<blockquote>“Tidaklah seorang muslim menanam tanaman… lalu dimakan oleh burung, manusia, atau hewan ternak, melainkan itu menjadi sedekah baginya.”<cite>HR. Bukhari no. 2320; Muslim no. 1553 (ringkasan)</cite></blockquote>
+</section>
+
+<section id="kuis">
+<div class="kick">Kuis</div><h2>Uji pemahaman</h2>
+<div class="q" id="qz"></div>
+</section>
+
+<section id="eb">
+<div style="max-width:1000px;margin:auto"><div class="kick">E-Book Mini</div><h2>Amanah di Tengah Asap</h2>
+<p>Ringkasan delapan halaman dari proposal. Pilih bab di daftar isi atau gunakan tombol dan tombol panah keyboard.</p></div>
+<div class="ebw"><div class="toc" id="toc" role="group" aria-label="Daftar isi"></div>
+<div class="rd"><div class="pg" id="pg" aria-live="polite"></div><div class="ctl"><button id="pv">Sebelumnya</button><div class="pr"><div id="pr"></div></div><button id="nx">Berikutnya</button></div></div></div>
+</section>
+
+<footer>
+<p><b>Rujukan utama:</b> Glauber dkk. (2016) The Cost of Fire, Bank Dunia; Koplitz dkk. (2016) Environmental Research Letters 11(9); Page dkk. (2002) Nature 420; Purnomo dkk. (2017); Tacconi (2016); SiPongi Kementerian Kehutanan; Fatwa MUI No. 30/2016; UU 41/1999, 32/2009, 39/2014, 26/2014, 6/2023. Daftar lengkap ada di proposal.</p>
+<p>Disusun dari proposal studi kasus Hanif Alfi, NIM 2610931029, Program Studi Teknik Industri, Fakultas Teknik, Universitas Andalas. Dosen pengampu: Dr. Lara Agnesta Putri, M.Pd.I.</p>
+</footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+/* menu */
+var menu=$("menu"),bg=$("burger");
+bg.onclick=function(){var s=menu.classList.toggle("show");bg.setAttribute("aria-expanded",s)};
+[].forEach.call(document.querySelectorAll(".dd>button"),function(b){b.onclick=function(e){e.stopPropagation();var d=b.parentNode,o=!d.classList.contains("open");closeDD();if(o){d.classList.add("open");b.setAttribute("aria-expanded","true")}}});
+function closeDD(){[].forEach.call(document.querySelectorAll(".dd"),function(d){d.classList.remove("open");d.firstChild.setAttribute("aria-expanded","false")})}
+document.addEventListener("click",closeDD);
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeDD()});
+menu.addEventListener("click",function(e){if(e.target.tagName==="A"){menu.classList.remove("show");bg.setAttribute("aria-expanded","false");closeDD()}});
+$("th").onclick=function(){var r=document.documentElement,d=r.getAttribute("data-theme")==="dark"||(!r.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme:dark)").matches);r.setAttribute("data-theme",d?"light":"dark")};
+/* progress + active link */
+var links=[].slice.call(menu.querySelectorAll("a")),secs=[].slice.call(document.querySelectorAll("section"));
+function sc(){var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$("rp").style.width=(p*100)+"%";
+ var cur="";secs.forEach(function(s){if(s.getBoundingClientRect().top<140)cur=s.id});
+ links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+cur)})}
+addEventListener("scroll",sc,{passive:true});sc();
+/* chart */
+var D=[["2015",2611,1,"Tahun kebakaran terbesar dalam data proposal; kondisi kering bertemu sumber api dan lahan rentan. Asap berdampak lintas negara."],["2019",1649,1,"Faktor yang berkontribusi: El Niño, periode tanpa hujan panjang, pola pembersihan lahan, akumulasi bahan bakar, dan kesiapsiagaan belum maksimal."],["2020",297,0,"Data SiPongi/KLHK."],["2021",359,0,"Data SiPongi/KLHK."],["2022",205,0,"Data SiPongi/KLHK; angka publikasi dapat berbeda antardokumen."],["2023",1161,1,"Tahun El Niño. Laporan kinerja KLHK menyebut pencegahan, pemantauan hotspot, pemadaman, dan kolaborasi sebagai upaya pengendalian."],["2024",377,0,"Lebih rendah dari 2019 dan 2023, tetapi belum membuktikan penyebab struktural telah selesai."],["2025",360,0,"Data SiPongi; masih tercatat kejadian meski lebih rendah."]];
+var cols=$("cols"),yrs=$("yrs");
+function pick(i){[].forEach.call(cols.children,function(c,k){c.setAttribute("aria-pressed",k===i)});$("det").innerHTML="<b>"+D[i][0]+": "+D[i][1].toLocaleString("id-ID")+" ribu hektare.</b> "+D[i][3]}
+D.forEach(function(d,i){var b=document.createElement("button");b.className="col"+(d[2]?" big":"");b.setAttribute("aria-pressed","false");b.setAttribute("aria-label",d[0]+", "+d[1]+" ribu hektare");b.innerHTML="<i style=\"height:"+Math.max(2,d[1]/2611*92)+"%\"></i>";b.onclick=function(){pick(i)};cols.appendChild(b);var s=document.createElement("span");s.textContent=d[0];yrs.appendChild(s)});pick(0);
+/* tab helper */
+function tabs(tid,pid,G){var t=$(tid),p=$(pid);function s(i){[].forEach.call(t.children,function(b,k){b.setAttribute("aria-selected",k===i)});p.innerHTML="<ul>"+G[i][1].map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul>"}G.forEach(function(g,i){var b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.textContent=g[0];b.onclick=function(){s(i)};t.appendChild(b)});s(0)}
+tabs("tabs","pn",[["Penyebab",["Ekonomi: api dipilih karena cepat dan murah untuk membuka lahan.","Sosial: kebiasaan turun-temurun, konflik lahan, kesadaran risiko rendah.","Kelalaian: api dari memasak, perkemahan, atau membakar sampah merembet.","Alam: kemarau panjang dan El Niño menurunkan kelembapan lahan.","Tata kelola: kanal pengering gambut dan penegakan hukum yang lemah."]],["Dampak",["Lingkungan: hilangnya keanekaragaman hayati, rusaknya gambut, emisi gas rumah kaca besar.","Kesehatan: gangguan pernapasan, iritasi mata dan kulit.","Sosial dan ekonomi: sekolah dan transportasi terganggu, kerugian besar negara.","Lintas batas: asap sampai ke negara tetangga; Indonesia mengesahkan Persetujuan ASEAN lewat UU 26/2014."]],["Gambut",["Indonesia memiliki sekitar 13 juta hektare gambut, terluas kedua di dunia setelah Brasil.","Gambut menyimpan karbon sangat besar dan dapat terbakar di bawah permukaan.","Api sulit dipadamkan dan asap bertahan lama.","Pembasahan dan restorasi perlu dilakukan sebelum musim kering."]]]);
+tabs("ptabs","pp",[["Masyarakat",["Tidak membuka lahan dengan membakar.","Memadamkan api dengan aman.","Melaporkan titik api dan ikut kegiatan pencegahan serta pemulihan."]],["Tokoh agama dan pendidikan",["Mengaitkan dalil amanah, fasad, dan mizan dalam khutbah, ceramah, dan pembelajaran.","Melengkapinya dengan pengetahuan praktis tentang bahaya asap dan api di gambut."]],["Pemerintah",["Peringatan dini, patroli, dan pemantauan gambut.","Penegakan aturan yang adil dan konsisten.","Dukungan teknik tanpa bakar dan transparansi data."]],["Pelaku usaha",["Pencegahan kebakaran di area kelola dan sarana pemadaman.","Pengawasan serta pemenuhan kewajiban pemulihan."]],["Mahasiswa dan peneliti",["Mengembangkan kajian lintas disiplin dan mengevaluasi program pencegahan.","Menyebarluaskan informasi yang terverifikasi.","Bagi calon insinyur industri: efisiensi biaya tidak boleh dibeli dengan kerusakan yang ditanggung orang lain."]]]);
+/* quiz */
+var Q=[["Apa arti khalifah dalam kajian ini?",["Pemilik mutlak alam","Pihak yang diberi mandat mengelola bumi","Penguasa hutan negara"],1,"Khalifah menerima kepercayaan mengelola bumi, bukan kepemilikan mutlak."],["Ayat mana yang menyebut kerusakan di darat dan laut akibat perbuatan manusia?",["QS. Ar-Rum [30]: 41","QS. Hud [11]: 61","QS. Al-Ahzab [33]: 72"],0,"QS. Ar-Rum [30]: 41."],["Nomor Fatwa MUI tentang pembakaran hutan dan lahan?",["No. 30 Tahun 2016","No. 41 Tahun 1999","No. 26 Tahun 2014"],0,"Fatwa MUI No. 30 Tahun 2016 menyatakan pembakaran yang merusak itu haram."],["Mengapa 99% penyebab manusia tidak otomatis membuktikan tiap kasus?",["Karena angka itu salah","Karena penyebab tiap kasus perlu pembuktian hukum","Karena api alami tidak ada"],1,"Angka itu pernyataan lembaga; penetapan penyebab tetap perlu bukti."],["Kaidah mana yang menolak membahayakan orang lain?",["La dharar wa la dhirar","Israf","Mizan"],0,"La dharar wa la dhirar: tidak boleh membahayakan diri sendiri maupun orang lain."]];
+var qi=0,sc2=0,qz=$("qz");
+function rq(){if(qi>=Q.length){qz.innerHTML="<h3>Skor: "+sc2+" dari "+Q.length+"</h3><p>"+(sc2>=4?"Pemahaman yang baik. Lanjutkan ke e-book untuk memperdalam.":"Coba baca e-book mini di bawah, lalu ulangi kuisnya.")+"</p><button class=\"btn p\" id=\"rs\">Ulangi</button>";$("rs").onclick=function(){qi=0;sc2=0;rq()};return}
+ var q=Q[qi];qz.innerHTML="<div class=\"note\">Soal "+(qi+1)+" dari "+Q.length+"</div><h3>"+q[0]+"</h3>"+q[1].map(function(o,i){return"<button class=\"opt\" data-i=\""+i+"\">"+o+"</button>"}).join("")+"<p class=\"note\" id=\"fb\" aria-live=\"polite\"></p>";
+ [].forEach.call(qz.querySelectorAll(".opt"),function(b){b.onclick=function(){var i=+b.dataset.i,all=qz.querySelectorAll(".opt");[].forEach.call(all,function(x){x.disabled=true});all[q[2]].classList.add("ok");if(i!==q[2])b.classList.add("no");else sc2++;$("fb").innerHTML=(i===q[2]?"Benar. ":"Belum tepat. ")+q[3]+" <button class=\"btn p\" id=\"nq\" style=\"margin-left:8px\">Lanjut</button>";$("nq").onclick=function(){qi++;rq()}}})}
+rq();
+/* ebook */
+var P=[["Pengantar","Mengapa hutan penting","<p>Hutan menyerap karbon, mengatur tata air, menjaga kesuburan tanah, dan menjadi habitat keanekaragaman hayati. Indonesia memiliki sekitar 13 juta hektare gambut, terluas kedua di dunia.</p><p>Ketika hutan dan gambut terbakar, fungsi penyangga kehidupan itu berbalik menjadi sumber bencana.</p>"],["Bab 1","Siapa khalifah itu?","<p>Khalifah adalah pihak yang diberi mandat mengelola bumi. Kekhawatiran malaikat dalam QS. Al-Baqarah [2]: 30 menunjukkan bahwa kerusakan adalah potensi yang sejak awal diwaspadai.</p><p>Tugasnya tiga: beribadah, memakmurkan bumi, dan menjaga keseimbangan alam.</p>"],["Bab 2","Amanah yang berat","<p>QS. Al-Ahzab [33]: 72 menggambarkan amanah yang enggan dipikul langit, bumi, dan gunung. Manusia memikulnya, maka mengkhianatinya demi kepentingan sesaat berarti berlaku zalim terhadap amanah dan sesama makhluk.</p><p>Amanah ini punya dimensi individu dan kolektif: pemerintah, pelaku usaha, dan masyarakat bertanggung jawab sesuai peran masing-masing.</p>"],["Bab 3","Api yang berulang","<p>Kebakaran besar terjadi pada 2015 (sekitar 2,61 juta ha), 2019 (sekitar 1,65 juta ha), dan 2023 (sekitar 1,16 juta ha). Pada 2024–2025 luasnya turun ke kisaran 360–377 ribu ha, tetapi 2026 kembali meluas.</p><p>Penyebabnya berlapis: api untuk membuka lahan, kebiasaan, kelalaian, kemarau dan El Niño, pengeringan gambut, serta lemahnya tata kelola.</p>"],["Bab 4","Murah bagi pelaku, mahal bagi semua","<p>Pembakaran dipandang lebih murah dan cepat. Namun Bank Dunia menaksir kerugian 2015 sedikitnya US$16,1 miliar, lebih besar daripada nilai tambah bruto industri sawit Indonesia pada 2014.</p><p>Biayanya ditanggung bersama: kesehatan, pendidikan, transportasi, dan udara yang sama-sama dihirup.</p>"],["Bab 5","Pelanggaran amanah","<p>Pembakaran yang merusak bertentangan dengan mandat memakmurkan bumi (QS. Hud [11]: 61), termasuk fasad (QS. Al-A’raf [7]: 56), menimbulkan mudarat bagi orang lain, dan tidak dibenarkan oleh keuntungan sesaat.</p><p>Kelalaian yang dapat dicegah juga bisa menjadi kegagalan menjalankan tanggung jawab, sesuai pembuktian tiap kasus.</p>"],["Bab 6","Fatwa dan hukum","<p>Fatwa MUI No. 30 Tahun 2016 menyatakan haram pembakaran hutan dan lahan yang merusak. Hukum positif melarangnya lewat UU Kehutanan, UU Lingkungan Hidup, dan UU Perkebunan.</p><p>Aturan dan fatwa saja belum cukup tanpa kesadaran etis dan religius yang menguatkannya.</p>"],["Penutup","Langkah bersama","<p>Tidak membakar untuk membuka lahan, membasahi dan memulihkan gambut, patroli dan peringatan dini, penegakan hukum yang adil, edukasi lewat masjid dan sekolah, serta menanam kembali sebagai amal yang pahalanya terus mengalir.</p><p>Bumi adalah amanah: menjaganya adalah ibadah sekaligus tanggung jawab sosial.</p>"]];
+var pi=0,toc=$("toc");
+P.forEach(function(p,i){var b=document.createElement("button");b.textContent=(i+1)+". "+p[0];b.onclick=function(){g(i)};toc.appendChild(b)});
+function g(n){pi=Math.max(0,Math.min(P.length-1,n));var p=P[pi];$("pg").innerHTML="<div class=\"kick\">"+p[0]+"</div><h3 style=\"font-size:1.7rem\">"+p[1]+"</h3>"+p[2];$("pr").style.width=((pi+1)/P.length*100)+"%";$("pv").disabled=pi===0;$("nx").disabled=pi===P.length-1;[].forEach.call(toc.children,function(b,k){if(k===pi)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current")})}
+$("pv").onclick=function(){g(pi-1)};$("nx").onclick=function(){g(pi+1)};
+document.addEventListener("keydown",function(e){var r=$("eb").getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){if(e.key==="ArrowRight")g(pi+1);if(e.key==="ArrowLeft")g(pi-1)}});
+g(0);
+})();
+</script>
+</body>
+</html>
